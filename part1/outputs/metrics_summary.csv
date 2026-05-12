@@ -1,0 +1,7 @@
+State,Metric,Ours,Paper,Δ
+Arkansas,OA,0.9687,0.968,0.0007
+Arkansas,Kappa,0.9521,0.951,0.0011
+Arkansas,F1,0.9303,0.933,-0.0027
+California,OA,0.8521,0.852,0.0001
+California,Kappa,0.8025,0.806,-0.0035
+California,F1,0.8212,0.829,-0.0078

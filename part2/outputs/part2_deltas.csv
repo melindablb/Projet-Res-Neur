@@ -1,0 +1,9 @@
+State,Mode,F1_mean,ΔF1,F1_std
+Arkansas,climate,0.9154,-0.0042,0.004
+Arkansas,soil,0.917,-0.0026,0.0102
+Arkansas,topo,0.926,0.0064,0.0018
+Arkansas,all,0.9152,-0.0043,0.0096
+California,climate,0.8358,0.0154,0.0035
+California,soil,0.8196,-0.0007,0.0092
+California,topo,0.8201,-0.0002,0.0067
+California,all,0.8363,0.0159,0.0003
